@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Космическая галерея</string>
+    <string name="gallery_counter">Экспонат %1$d из %2$d</string>
+    <string name="space_1_title">Красная планета: Марс</string>
+    <string name="space_1_author">Наблюдение телескопа</string>
+    <string name="space_2_title">Кольца Сатурна</string>
+    <string name="space_2_author">Миссия «Кассини»</string>
+    <string name="space_3_title">Туманность Ориона</string>
+    <string name="space_3_author">Глубокий космос</string>
+    <string name="space_4_title">Полное солнечное затмение</string>
+    <string name="space_4_author">Астрофотография</string>
+    <string name="artwork_credit">%1$s (%2$d)</string>
+    <string name="previous">Назад</string>
+    <string name="next">Вперёд</string>
+</resources>
