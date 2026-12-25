@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Полка книг</string>
+    <string name="loading_failed">Не удалось загрузить книги</string>
+    <string name="retry">Повторить</string>
+    <string name="empty">Ничего не найдено</string>
+    <string name="unknown_title">Без названия</string>
+    <string name="topic_scifi">Фантастика</string>
+    <string name="topic_space">Космос</string>
+    <string name="topic_kotlin">Kotlin</string>
+</resources>
